@@ -1,0 +1,2 @@
+0
+SimpleGoal: [] Pray Daily (Every morning and evening) 100 False
